@@ -445,6 +445,10 @@ window.PORTFOLIO_CONTENT = {
     headingLines: ["THANK", "YOU"],
     phone: "077 4726 832",
     phoneHref: "tel:0774726832",
+    cv: {
+  label: "Download CV",
+  file: "documents/Adithya_Sithumini_CV.pdf"
+},
     email: "adithyasithumini0@gmail.com",
     emailHref: "mailto:adithyasithumini0@gmail.com",
     closingNote:

@@ -1515,3 +1515,31 @@ button:focus-visible {
     transform: none;
   }
 }
+/* CV Download Button */
+.contact-cv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  padding: 14px 26px;
+  background: #b51f2b;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid #b51f2b;
+  transition: background 0.25s ease, color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.contact-cv-btn:hover {
+  background: transparent;
+  color: #b51f2b;
+  transform: translateY(-2px);
+}
+
+.contact-cv-btn[hidden] {
+  display: none;
+}
