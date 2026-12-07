@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 680" width="520" height="680" role="img" aria-label="Experience vertical portrait placeholder">
+  <defs>
+    <linearGradient id="exp_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1717"/>
+      <stop offset="60%" stop-color="#2F2323"/>
+      <stop offset="100%" stop-color="#120E0E"/>
+    </linearGradient>
+    <linearGradient id="exp_light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.16)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="680" fill="url(#exp_bg)"/>
+  <!-- Architectural studio backdrop lines -->
+  <line x1="0" y1="140" x2="520" y2="60" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <line x1="0" y1="220" x2="520" y2="140" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
+  <rect x="330" y="0" width="190" height="680" fill="url(#exp_light)" opacity="0.45"/>
+  <!-- Stylized portrait silhouette -->
+  <path d="M90 680 C98 530 156 456 226 438 L314 438 C382 456 436 530 444 680 Z" fill="#EFE7DF"/>
+  <path d="M236 350 L236 446 Q270 472 304 446 L304 350 Z" fill="#C8A792"/>
+  <ellipse cx="270" cy="240" rx="84" ry="102" fill="#211615"/>
+  <path d="M198 232 C198 164 230 136 270 136 C310 136 342 164 342 232 C342 300 308 358 270 358 C232 358 198 300 198 232 Z" fill="#C8A792"/>
+  <path d="M190 226 C194 150 232 122 274 122 C316 122 352 156 348 220 C324 186 296 172 270 174 C242 172 214 186 190 226 Z" fill="#211615"/>
+  <rect x="145" y="596" width="230" height="36" rx="18" fill="rgba(180,34,37,0.88)"/>
+  <text x="260" y="619" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#FAF6F2">EXPERIENCE PHOTO</text>
+</svg>

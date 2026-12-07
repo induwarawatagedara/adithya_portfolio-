@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 180" width="380" height="180" role="img" aria-label="PROJECT 3 · 04 placeholder">
+  <defs>
+    <linearGradient id="tile_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6DBD2"/>
+      <stop offset="100%" stop-color="#C9B7AA"/>
+    </linearGradient>
+  </defs>
+  <rect width="380" height="180" fill="url(#tile_bg)"/>
+  
+          <rect x="57" y="36" width="266" height="79" rx="10" fill="#261E1E"/>
+          <rect x="72" y="43" width="236" height="61" rx="4" fill="#FAF6F2"/>
+          <rect x="91" y="52" width="99" height="43" rx="4" fill="#B42225" opacity="0.82"/>
+          <rect x="205" y="56" width="84" height="10" rx="4" fill="#261E1E" opacity="0.4"/>
+          <rect x="205" y="77" width="61" height="10" rx="4" fill="#261E1E" opacity="0.2"/>
+          <rect x="144" y="115" width="91" height="13" rx="3" fill="#4B3E3E"/>
+        
+  <rect x="102" y="140" width="176" height="24" rx="12" fill="rgba(28, 14, 14, 0.72)"/>
+  <text x="190" y="156" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#FAF6F2">PROJECT 3 · 04</text>
+</svg>

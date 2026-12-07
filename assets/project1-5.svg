@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-label="PROJECT 1 · 05 placeholder">
+  <defs>
+    <linearGradient id="tile_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAD7C9"/>
+      <stop offset="100%" stop-color="#CEAC95"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="420" fill="url(#tile_bg)"/>
+  
+          <rect x="59" y="67" width="302" height="269" rx="12" fill="#FFFFFF" opacity="0.92"/>
+          <rect x="76" y="92" width="151" height="34" rx="4" fill="#B42225" opacity="0.85"/>
+          <rect x="76" y="147" width="269" height="92" rx="6" fill="#CEAC95" opacity="0.35"/>
+          <rect x="76" y="260" width="118" height="46" rx="5" fill="#B42225" opacity="0.25"/>
+          <rect x="210" y="260" width="134" height="46" rx="5" fill="#2A1F1F" opacity="0.16"/>
+        
+  <rect x="122" y="380" width="176" height="24" rx="12" fill="rgba(28, 14, 14, 0.72)"/>
+  <text x="210" y="396" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#FAF6F2">PROJECT 1 · 05</text>
+</svg>

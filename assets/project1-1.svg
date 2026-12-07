@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200" role="img" aria-label="PROJECT 1 · 01 placeholder">
+  <defs>
+    <linearGradient id="tile_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5D8CE"/>
+      <stop offset="100%" stop-color="#CBB7A9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#tile_bg)"/>
+  
+          <g transform="rotate(-7 200 100)">
+            <rect x="80" y="44" width="224" height="96" rx="10" fill="#FAF6F2" stroke="rgba(0,0,0,0.08)" stroke-width="2"/>
+            <rect x="104" y="58" width="96" height="48" rx="6" fill="#B42225" opacity="0.8"/>
+            <rect x="216" y="62" width="64" height="8" rx="4" fill="#2A1F1F" opacity="0.45"/>
+            <rect x="216" y="82" width="48" height="8" rx="4" fill="#2A1F1F" opacity="0.25"/>
+          </g>
+        
+  <rect x="112" y="160" width="176" height="24" rx="12" fill="rgba(28, 14, 14, 0.72)"/>
+  <text x="200" y="176" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#FAF6F2">PROJECT 1 · 01</text>
+</svg>
