@@ -518,14 +518,6 @@
       cvLink.hidden = false;
     }
   }
-    // CV Download
-    const cvLink = document.getElementById("contact-cv-link");
-    if (cvLink && c.cv && c.cv.file) {
-      cvLink.href = safeUrl(c.cv.file);
-      cvLink.textContent = c.cv.label || "Download CV";
-      cvLink.setAttribute("download", "");
-      cvLink.hidden = false;
-    }
   function setupMobileNav() {
     const toggle = document.getElementById("nav-toggle");
     const links = document.getElementById("nav-links");
