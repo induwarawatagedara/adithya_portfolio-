@@ -500,11 +500,22 @@
         c.phoneHref || `tel:${(c.phone || "").replace(/[^\d+]/g, "")}`;
     }
 
-    const emailLink = document.getElementById("contact-email-link");
+        const emailLink = document.getElementById("contact-email-link");
     const emailText = document.getElementById("contact-email-text");
+
     if (emailLink && emailText) {
       emailText.textContent = c.email || "";
       emailLink.href = c.emailHref || `mailto:${c.email || ""}`;
+    }
+
+    // CV Download
+    const cvLink = document.getElementById("contact-cv-link");
+
+    if (cvLink && c.cv && c.cv.file) {
+      cvLink.href = safeUrl(c.cv.file);
+      cvLink.textContent = c.cv.label || "Download CV";
+      cvLink.setAttribute("download", "");
+      cvLink.hidden = false;
     }
   }
     // CV Download
